@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dr. Ricardo Dias | Especialista em Advocacia Previdenciária</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- NAVBAR -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <i class="fas fa-scale-balanced"></i>
+                <span>Dr. Ricardo Dias</span>
+            </div>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#home" class="nav-link">Início</a></li>
+                <li><a href="#sobre" class="nav-link">Sobre</a></li>
+                <li><a href="#servicos" class="nav-link">Serviços</a></li>
+                <li><a href="#resultados" class="nav-link">Resultados</a></li>
+                <li><a href="#contato" class="nav-link">Contato</a></li>
+            </ul>
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- HERO SECTION -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1 class="hero-title">Sua Aposentadoria é Nossa Missão</h1>
+            <p class="hero-subtitle">Especialista em Advocacia Previdenciária com 15+ anos de experiência</p>
+            <p class="hero-description">Lutamos pelos seus direitos previdenciários com dedicação, transparência e resultados comprovados</p>
+            <button class="btn btn-primary" onclick="document.getElementById('contato').scrollIntoView({ behavior: 'smooth' })">Agende uma Consulta</button>
+        </div>
+        <div class="hero-background">
+            <div class="blob blob-1"></div>
+            <div class="blob blob-2"></div>
+            <div class="blob blob-3"></div>
+        </div>
+    </section>
+
+    <!-- SOBRE SECTION -->
+    <section id="sobre" class="sobre">
+        <div class="container">
+            <h2 class="section-title">Sobre o Dr. Ricardo Dias</h2>
+            <div class="sobre-content">
+                <div class="sobre-text">
+                    <h3>Dedicado à Sua Segurança Social</h3>
+                    <p>Com mais de 15 anos atuando exclusivamente em advocacia previdenciária, tenho me dedicado a recuperar e assegurar os direitos de aposentadoria, pensões e benefícios de milhares de clientes em todo o Brasil.</p>
+                    
+                    <p>Minha especialização inclui INSS, contribuinte individual, segurado especial, reforma da previdência e revisões de benefícios.</p>
+                    
+                    <div class="credentials">
+                        <div class="credential">
+                            <i class="fas fa-certificate"></i>
+                            <h4>OAB/SP 100.000</h4>
+                            <p>Regularizado e ativo</p>
+                        </div>
+                        <div class="credential">
+                            <i class="fas fa-trophy"></i>
+                            <h4>5.000+ Clientes</h4>
+                            <p>Casos resolvidos com sucesso</p>
+                        </div>
+                        <div class="credential">
+                            <i class="fas fa-handshake"></i>
+                            <h4>100% Transparência</h4>
+                            <p>Sem custos ocultos</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="sobre-image">
+                    <img src="assets/images/como-se-tornar-um-advogado-de-sucesso.jpg" alt="Dr. Ricardo Dias">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SERVIÇOS SECTION -->
+    <section id="servicos" class="servicos">
+        <div class="container">
+            <h2 class="section-title">Serviços Especializados</h2>
+            <p class="section-subtitle">Soluções completas em advocacia previdenciária</p>
+            
+            <div class="servicos-grid">
+                <div class="servico-card">
+                    <div class="servico-icon">
+                        <i class="fas fa-user-check"></i>
+                    </div>
+                    <h3>Aposentadoria por Tempo de Contribuição</h3>
+                    <p>Análise completa do seu tempo de serviço, cálculo preciso de contribuições e ação judicial para obter sua aposentadoria de forma justa.</p>
+                    <a href="#contato" class="servico-link">Saiba mais →</a>
+                </div>
+
+                <div class="servico-card">
+                    <div class="servico-icon">
+                        <i class="fas fa-calendar-alt"></i>
+                    </div>
+                    <h3>Aposentadoria por Idade</h3>
+                    <p>Verificação de requisitos, cálculo de benefício e representação legal para garantir sua aposentadoria conforme os critérios estabelecidos.</p>
+                    <a href="#contato" class="servico-link">Saiba mais →</a>
+                </div>
+
+                <div class="servico-card">
+                    <div class="servico-icon">
+                        <i class="fas fa-briefcase"></i>
+                    </div>
+                    <h3>Aposentadoria do Contribuinte Individual</h3>
+                    <p>Especialidade única para profissionais autônomos. Comprovação de contribuições e ações para regularizar sua aposentadoria.</p>
+                    <a href="#contato" class="servico-link">Saiba mais →</a>
+                </div>
+
+                <div class="servico-card">
+                    <div class="servico-icon">
+                        <i class="fas fa-leaf"></i>
+                    </div>
+                    <h3>Aposentadoria do Segurado Especial</h3>
+                    <p>Documentação e comprovação de atividade rural. Ação para reconhecer seu tempo como segurado especial e obter o benefício.</p>
+                    <a href="#contato" class="servico-link">Saiba mais →</a>
+                </div>
+
+                <div class="servico-card">
+                    <div class="servico-icon">
+                        <i class="fas fa-sync"></i>
+                    </div>
+                    <h3>Revisão de Aposentadorias</h3>
+                    <p>Análise de aposentadorias já concedidas para aumento de benefício. Cálculos anteriores podem estar prejudicando você.</p>
+                    <a href="#contato" class="servico-link">Saiba mais →</a>
+                </div>
+
+                <div class="servico-card">
+                    <div class="servico-icon">
+                        <i class="fas fa-heart"></i>
+                    </div>
+                    <h3>Pensão por Morte</h3>
+                    <p>Orientação e representação para requerimento, impugnação ou revisão de pensões. Proteção dos direitos dos seus beneficiários.</p>
+                    <a href="#contato" class="servico-link">Saiba mais →</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- DIFERENCIAIS SECTION -->
+    <section class="diferenciais">
+        <div class="container">
+            <h2 class="section-title">Por Que Escolher Nossos Serviços</h2>
+            
+            <div class="diferenciais-grid">
+                <div class="diferencial-item">
+                    <div class="diferencial-number">1</div>
+                    <h3>Análise Gratuita Inicial</h3>
+                    <p>Consulta preliminar sem qualquer compromisso para avaliar seu caso</p>
+                </div>
+
+                <div class="diferencial-item">
+                    <div class="diferencial-number">2</div>
+                    <h3>Honorários Contingenciados</h3>
+                    <p>Você só paga se ganhar o caso. Sem risco para você</p>
+                </div>
+
+                <div class="diferencial-item">
+                    <div class="diferencial-number">3</div>
+                    <h3>Equipe Dedicada</h3>
+                    <p>Acompanhamento pessoal do seu processo do início ao fim</p>
+                </div>
+
+                <div class="diferencial-item">
+                    <div class="diferencial-number">4</div>
+                    <h3>Tecnologia Avançada</h3>
+                    <p>Sistema de acompanhamento online para você monitorar seu caso</p>
+                </div>
+
+                <div class="diferencial-item">
+                    <div class="diferencial-number">5</div>
+                    <h3>Transparência Total</h3>
+                    <p>Relatórios detalhados e comunicação clara em cada etapa</p>
+                </div>
+
+                <div class="diferencial-item">
+                    <div class="diferencial-number">6</div>
+                    <h3>Taxa de Sucesso Comprovada</h3>
+                    <p>Mais de 85% de aprovação em ações previdenciárias</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- RESULTADOS SECTION -->
+    <section id="resultados" class="resultados">
+        <div class="container">
+            <h2 class="section-title">Resultados e Depoimentos</h2>
+            
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <h3 class="stat-number">5.000+</h3>
+                    <p>Clientes Satisfeitos</p>
+                </div>
+                <div class="stat-card">
+                    <h3 class="stat-number">85%</h3>
+                    <p>Taxa de Sucesso</p>
+                </div>
+                <div class="stat-card">
+                    <h3 class="stat-number">R$ 50M+</h3>
+                    <p>Recuperados para Clientes</p>
+                </div>
+                <div class="stat-card">
+                    <h3 class="stat-number">15+</h3>
+                    <p>Anos de Experiência</p>
+                </div>
+            </div>
+
+            <div class="testimonials-grid">
+                <div class="testimonial">
+                    <div class="testimonial-text">
+                        <p>"O Dr. Ricardo foi extremamente profissional. Conseguiu minha aposentadoria em tempo recorde. Recomendo muito!"</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <strong>Maria Silva</strong>
+                        <span>Aposentadoria Concedida - R$ 127.000 em Retroativos</span>
+                    </div>
+                </div>
+
+                <div class="testimonial">
+                    <div class="testimonial-text">
+                        <p>"Achava que tinha perdido a oportunidade de aposentar. O Dr. Ricardo provou que ainda tinha direito. Muito grato!"</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <strong>João Santos</strong>
+                        <span>Revisão de Aposentadoria - Aumento de 40%</span>
+                    </div>
+                </div>
+
+                <div class="testimonial">
+                    <div class="testimonial-text">
+                        <p>"Excelente atendimento, sem cobranças ocultas. Transparência e profissionalismo. Muito satisfeito com o resultado."</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <strong>Carlos Oliveira</strong>
+                        <span>Contribuinte Individual - Aposentadoria Garantida</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTATO SECTION -->
+    <section id="contato" class="contato">
+        <div class="container">
+            <h2 class="section-title">Entre em Contato</h2>
+            <p class="section-subtitle">Vamos discutir como posso ajudar a proteger seus direitos previdenciários</p>
+            
+            <div class="contato-content">
+                <div class="contato-info">
+                    <div class="info-item">
+                        <i class="fas fa-phone"></i>
+                        <div>
+                            <h4>Telefone</h4>
+                            <p>(11) 98765-4321</p>
+                        </div>
+                    </div>
+
+                    <div class="info-item">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <h4>Email</h4>
+                            <p>contato@ricardodias.adv.br</p>
+                        </div>
+                    </div>
+
+                    <div class="info-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div>
+                            <h4>Endereço</h4>
+                            <p>Av. Paulista, 1000 - Sala 1500<br>São Paulo, SP - 01311-100</p>
+                        </div>
+                    </div>
+
+                    <div class="info-item">
+                        <i class="fas fa-clock"></i>
+                        <div>
+                            <h4>Horário de Atendimento</h4>
+                            <p>Seg. a Sex.: 9h às 18h<br>Sábados: 9h às 13h</p>
+                        </div>
+                    </div>
+                </div>
+
+                <form class="consultation-form" id="consultationForm">
+                    <div class="form-group">
+                        <input type="text" name="name" placeholder="Seu Nome" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" name="email" placeholder="Seu Email" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="tel" name="phone" placeholder="Seu Telefone" required>
+                    </div>
+                    <div class="form-group">
+                        <select name="serviceType" required>
+                            <option value="">Selecione o tipo de serviço</option>
+                            <option value="aposentadoria-tempo">Aposentadoria por Tempo de Contribuição</option>
+                            <option value="aposentadoria-idade">Aposentadoria por Idade</option>
+                            <option value="contribuinte-individual">Contribuinte Individual</option>
+                            <option value="segurado-especial">Segurado Especial</option>
+                            <option value="revisao">Revisão de Aposentadoria</option>
+                            <option value="pensao">Pensão por Morte</option>
+                            <option value="outro">Outro</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <textarea name="description" placeholder="Descreva brevemente seu caso..." rows="5" required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-full">Enviar Mensagem</button>
+                    <p id="formMessage" >Você será redirecionado para o WhatsApp após enviar sua consulta.</p>
+                </form>    
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>Dr. Ricardo Dias</h4>
+                    <p>Especialista em Advocacia Previdenciária</p>
+                    <p>OAB/SP 100.000</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Navegação Rápida</h4>
+                    <ul>
+                        <li><a href="#home">Início</a></li>
+                        <li><a href="#sobre">Sobre</a></li>
+                        <li><a href="#servicos">Serviços</a></li>
+                        <li><a href="#resultados">Resultados</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Redes Sociais</h4>
+                    <div class="social-links">
+                        <a href="#" class="social-link"><i class="fab fa-linkedin"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-facebook"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Dr. Ricardo Dias - Advocacia Previdenciária. Todos os direitos reservados.</p>
+                <p><small>Este site é informativo. Nada aqui constitui aconselhamento jurídico formal.</small></p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
