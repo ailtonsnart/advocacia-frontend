@@ -89,65 +89,94 @@ const animateOnScroll = () => {
 document.addEventListener('DOMContentLoaded', animateOnScroll);
 
 // ================================
-// FORMULÁRIO DE CONTATO
+// FORMULÁRIO DE CONSULTA
 // ================================
 
-const form = document.getElementById("consultationForm");
-const button = form.querySelector("button")
+document.addEventListener("DOMContentLoaded", () => {
+  const modal = document.getElementById("modalConsulta");
+  const btn = document.getElementById("openModal");
+  const close = document.querySelector(".close");
+  const form = document.getElementById("consultationFormFirst");
+  const button = form.querySelector("button");
 
-form.addEventListener("submit", async (event) => {
+  // Abrir modal
+  btn.addEventListener("click", () => {
+    modal.style.display = "flex";
+    document.body.style.overflow = "hidden";
+  });
+
+  // Fechar no X
+  close.addEventListener("click", () => {
+    fecharModal();
+  });
+
+  // Fechar clicando fora do conteúdo
+  modal.addEventListener("click", (e) => {
+    if (e.target === modal) {
+      fecharModal();
+    }
+  });
+
+  function fecharModal() {
+    modal.style.display = "none";
+    document.body.style.overflow = "auto";
+  }
+
+  // Envio do formulário
+  form.addEventListener("submit", async (event) => {
     event.preventDefault();
 
     button.disabled = true;
     button.textContent = "Enviando...";
 
-    // Coletar dados do formulário
     const data = {
-        name: form.name.value,
-        email: form.email.value,
-        phone: form.phone.value,
-        serviceType: form.serviceType.value,
-        description: form.description.value
-    }; 
+      name: form.name.value,
+      email: form.email.value,
+      phone: form.phone.value,
+      serviceType: form.serviceType.value,
+      description: form.description.value,
+    };
 
-    // Enviar dados para o backend
     try {
-        const response = await fetch("https://advocacia-backend-7a5j.onrender.com/consultations", {
-            method: "POST",
-            headers: {
-                "Content-Type": "application/json"
-            },
-            body: JSON.stringify(data)
-    });
-    if (!response.ok) throw new Error();
+      const response = await fetch(
+        "https://advocacia-backend-7a5j.onrender.com/consultations",
+        {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify(data),
+        }
+      );
 
-    // Número de telefone da empresa (com código do país, sem espaços ou caracteres especiais)
-    const phoneCompany = "98985754673";
+      if (!response.ok) throw new Error("Erro no backend");
 
-    // Criar mensagem formatada para o WhatsApp
-    const message = `Nova solicitação de consulta
-    
-    Nome: ${data.name}
-    Email: ${data.email}
-    Telefone: ${data.phone}
-    Serviço: ${data.serviceType}
-    Descrição: ${data.description}`;
+      const phoneCompany = "98985754673";
 
-    // Codificar a mensagem para URL
-    const encodedMessage = encodeURIComponent(message);
+      const message = `Nova solicitação de consulta
 
-        // Abrir WhatsApp com a mensagem pré-preenchida
-        window.open(`https://wa.me/${phoneCompany}?text=${encodedMessage}`, '_blank');
-    
+Nome: ${data.name}
+Email: ${data.email}
+Telefone: ${data.phone}
+Serviço: ${data.serviceType}
+Descrição: ${data.description}`;
 
-    // Exibir notificação de sucesso
-    form.reset();
+      window.open(
+        `https://wa.me/${phoneCompany}?text=${encodeURIComponent(message)}`,
+        "_blank"
+      );
+
+      form.reset();
+      fecharModal();
 
     } catch (error) {
-        alert("Ocorreu um erro ao enviar a consulta. Por favor, tente novamente.");
-        console.error(error);
+      alert("Ocorreu um erro ao enviar a consulta. Tente novamente.");
+      console.error(error);
+    } finally {
+      button.disabled = false;
+      button.textContent = "Enviar Mensagem";
     }
-})
+  });
+});
+
 
 // ================================
 // NOTIFICAÇÕES
